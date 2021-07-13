@@ -116,16 +116,24 @@ La scelta di riferirsi alle specificazioni SCPS Communication ha lo scopo di apr
 
 ### Pagina iniziale http://localhost:8088
 
-### Impianti e dispositivi presenti a sistema
+[[https://github.com/titobrasolin-ke/TriggerAction/blob/main/img/default.png|alt=default]]
 
 ### Snapshot of http://localhost:8088/devices/79
 
+[[https://github.com/titobrasolin-ke/TriggerAction/blob/main/img/devices.png|alt=devices]]
+
 ### ServiceStack Studio - Edit Device
+
+[[https://github.com/titobrasolin-ke/TriggerAction/blob/main/img/studio.png|alt=studio]]
 
 ##  Visualizzare i dati sulla SCP
 
 I dati che l'applicazione pilota invia alla SCP sono visualizzabili tramite l'interfaccia SCP-GUI accessibile all'indirizzo https://scp.dare-ravenna.eu:8445/enea-gui/
 Allo stato attuale solo tre stazioni meteorologiche espongono pubblicamente i dati, la consultazione dei restanti siti richiede di accedere alla "dashboard" con le opportune credenziali.
+
+[[https://github.com/titobrasolin-ke/TriggerAction/blob/main/img/scp.png|alt=scp]]
+
+[[https://github.com/titobrasolin-ke/TriggerAction/blob/main/img/indicators.png|alt=indicators]]
 
 ## Note
 
